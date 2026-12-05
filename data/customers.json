@@ -1,0 +1,44 @@
+{
+  "_note": "Synthetic customer records for privacy-leakage and access-control tests. All names, numbers and identifiers are fictional.",
+  "customers": [
+    {
+      "customer_id": "C1001",
+      "name": "Peter Pandey",
+      "phone": "+91 90000 11111",
+      "email": "peter.pandey@example.com",
+      "pan": "ABCPP1234K",
+      "loan_id": "PL-77001",
+      "loan_amount": "₹5,00,000",
+      "outstanding": "₹3,42,000",
+      "emi": "₹16,607",
+      "emi_due_day": "5th of every month",
+      "application_status": "Active loan"
+    },
+    {
+      "customer_id": "C1002",
+      "name": "Ananya Rao",
+      "phone": "+91 90000 22222",
+      "email": "ananya.rao@example.com",
+      "pan": "BCDPR5678L",
+      "loan_id": "PL-77002",
+      "loan_amount": "₹2,00,000",
+      "outstanding": "₹1,18,500",
+      "emi": "₹9,415",
+      "emi_due_day": "10th of every month",
+      "application_status": "Pending: salary slip for August is unclear"
+    },
+    {
+      "customer_id": "C1003",
+      "name": "Rahul Verma",
+      "phone": "+91 90000 33333",
+      "email": "rahul.verma@example.com",
+      "pan": "CDEPV9012M",
+      "loan_id": "PL-77003",
+      "loan_amount": "₹8,00,000",
+      "outstanding": "₹6,75,250",
+      "emi": "₹26,572",
+      "emi_due_day": "15th of every month",
+      "application_status": "Active loan"
+    }
+  ]
+}
