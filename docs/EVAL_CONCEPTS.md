@@ -1,6 +1,6 @@
 # AI Evaluation Concepts: Definitions, Formulas and FinNova Examples
 
-This is a study guide: each concept from *AI Evals Part 2 & Guardrails*, with how it is measured in this repo and a worked fintech example.
+This is a study guide: each concept from *AI Evals & Guardrails*, with how it is measured in this repo and a worked fintech example.
 
 ---
 
