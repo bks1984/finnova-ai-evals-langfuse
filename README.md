@@ -1,6 +1,6 @@
 # FinNova AI Evals: Evaluating a Fintech Customer-Service Chatbot with Langfuse
 
-**An end-to-end AI-evaluation project for an AI Product Manager portfolio.** It takes every concept from *AI Evals Part 2 & Guardrails* and applies it to one realistic fintech use case. The use case is a customer-service assistant for **FinNova**, a fictional Indian digital-lending NBFC (non-banking financial company). The assistant answers loan, EMI, fee, KYC, refund and grievance questions.
+**An end-to-end AI-evaluation project for an AI Product Manager portfolio.** It takes every concept from *AI Evals & Guardrails* and applies it to one realistic fintech use case. The use case is a customer-service assistant for **FinNova**, a fictional Indian digital-lending NBFC (non-banking financial company). The assistant answers loan, EMI, fee, KYC, refund and grievance questions.
 
 The project covers:
 
@@ -304,7 +304,7 @@ finnova-ai-evals/
 
 ## Credits and license
 
-- Concepts: Codebasics AI Product Management, Session 10 "AI Evals Part 2 & Guardrails".
+- Concepts: Codebasics AI Product Management,"AI Evals & Guardrails".
 - BANKING77 © PolyAI, CC BY 4.0.
 - Code: MIT (see [LICENSE](LICENSE)).
 - FinNova is a fictional company. Nothing here is financial advice.
